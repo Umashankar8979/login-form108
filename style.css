@@ -1,0 +1,7 @@
+a:hover{
+    text-decoration: underline;
+}
+body{
+    background: linear-gradient(135deg, rgba(106,17,203,0.2), rgba(37,117,252,0.2)); backdrop-filter: blur(12px);
+}
+
